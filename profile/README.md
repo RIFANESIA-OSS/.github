@@ -1,5 +1,6 @@
 <div align="center">
 
+![](https://avatars.githubusercontent.com/u/290826064?s=200&v=4)
 # RIFANESIA OSS
 
 ### Reliable software systems for infrastructure, backend engineering, and developer tooling.
