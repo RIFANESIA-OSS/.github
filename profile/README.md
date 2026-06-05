@@ -1,19 +1,20 @@
 <div align="center">
 
 ![](https://avatars.githubusercontent.com/u/290826064?s=200&v=4)
+
 # RIFANESIA OSS
 
 ### Reliable software systems for infrastructure, backend engineering, and developer tooling.
 
 Building maintainable, performance-conscious, and production-oriented software for modern development workflows.
 
-<h2 align="center">
-  <a href="https://rifanesia.com">🌐</a>
-</h2>
+<p align="center">
+  <a href="https://rifanesia.com">
+    <img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=rocket&logoColor=white" alt="Website" />
+  </a>
+</p>
 
 </div>
-
----
 
 ## About Us
 
@@ -23,7 +24,7 @@ We work on projects that support backend systems, internal platforms, automation
 
 Our goal is to create software that is practical, stable, and useful for real-world engineering environments.
 
----
+
 
 ## What We Build
 
