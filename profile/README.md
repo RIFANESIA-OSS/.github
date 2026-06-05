@@ -7,10 +7,9 @@
 
 Building maintainable, performance-conscious, and production-oriented software for modern development workflows.
 
-<p align="center">
-  <a href="https://rifanesia.com">
- 🌐
-</p>
+<h2 align="center">
+  <a href="https://rifanesia.com">🌐</a>
+</h2>
 
 </div>
 
